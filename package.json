@@ -15,7 +15,7 @@
     "select2": "^4.1.0-rc.0"
   },
   "scripts": {
-    "build": "node init && node esbuild.config.js",
-    "build:css": "node init && sass ./app/assets/stylesheets/application.bootstrap.scss:./app/assets/builds/application.css --no-source-map --load-path=node_modules"
+    "build": "node esbuild.config.js",
+    "build:css": "sass ./app/assets/stylesheets/application.bootstrap.scss:./app/assets/builds/application.css --no-source-map --load-path=node_modules"
   }
 }
